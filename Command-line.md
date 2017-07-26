@@ -60,9 +60,9 @@ print(sess.run(hello))
   
 # install CNTK  
 **result of many and many install(lol), binary script installation is the best way.  
-https://docs.microsoft.com/en-us/cognitive-toolkit/setup-linux-binary-script   
+https://docs.microsoft.com/en-us/cognitive-toolkit/setup-linux-binary-script**  
   
-Step 1: Download the appropriate binary package from CNTK Releases page. Unpack the tar.  
+**Step 1: Download the appropriate binary package from CNTK Releases page. Unpack the tar.  
 Note: Choose a GPU binary download only if your machine has an NVidia GPU.  
 Step 2: Run bash Installation script  
 Below we assume that you have unpacked the CNTK Binary package to /home/username. Please use the following commands,   depending on your preferred CNTK Python version**  
