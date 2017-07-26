@@ -50,7 +50,7 @@ sudo apt-get install python3-pip python3-dev
 pip3 install tensorflow-gpu  
 pip install --upgrade pip  
   
-#Check Tensorflow 
+# Check Tensorflow 
 python3  
 **(Python code)**  
 import tensorflow as tf  
