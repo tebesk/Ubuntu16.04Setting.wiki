@@ -1,7 +1,7 @@
-# Welcome to the Ubuntu16.04Setting wiki!
+# Welcome to the Ubuntu16.04 Setting wiki!
 **The GPU-enabled version of TensorFlow has the following requirements:  
 64-bit Linux  
-Python 2.7  
+Python 3.5  
 CUDA 8.0 (CUDA 8.0 required for Pascal GPUs)  
 cuDNN v5.1**  
 
